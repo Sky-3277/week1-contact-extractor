@@ -1,0 +1,15 @@
+{
+  "emails": [
+    "rahul@example.com",
+    "hr.team@company.ca",
+    "support123@test.org",
+    "aakash@gmail.com"
+  ],
+  "phone_numbers": [
+    "416-555-1234",
+    "(647) 888-9999",
+    "905 222 1111",
+    "9873096101",
+    "2262003277"
+  ]
+}
